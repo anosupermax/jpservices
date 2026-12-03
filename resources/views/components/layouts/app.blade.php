@@ -16,5 +16,7 @@
     </main>
 
     <x-site-footer />
+
+    <x-whatsapp-button />
 </body>
 </html>
